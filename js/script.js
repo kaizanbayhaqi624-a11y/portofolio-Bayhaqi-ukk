@@ -8,7 +8,7 @@
    --------------------------------------------------------- */
 const CONFIG = {
   email: 'kaizanbayhaqi624@gmail.com',
-  github: 'https://github.com/BayhaqiAbdullahKaizan',
+  github: 'https://github.com/kaizanbayhaqi624-a11y',
   instagram: 'https://www.instagram.com/haqq_zzz',
   instagramHandle: '@haqq_zzz',
   // Opsional: alamat form Formspree (contoh 'https://formspree.io/f/xxxxxxx').
