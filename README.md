@@ -90,5 +90,5 @@ portofolio-bayhaqi/
 - Proyek dan sertifikat baru ditambahkan pada array `PROJECTS` dan `CERTIFICATES` di `js/script.js`, lalu gambarnya disimpan di folder `assets/images`.
 
 ## Kontak
-- GitHub: https://github.com/BayhaqiAbdullahKaizan
+- GitHub: https://github.com/kaizanbayhaqi624-a11y
 - Instagram: https://www.instagram.com/haqq_zzz
